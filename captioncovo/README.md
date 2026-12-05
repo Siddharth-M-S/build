@@ -1,5 +1,7 @@
 # CaptionCove
 
+**Live demo:** https://siddharth-m-s.github.io/build/captioncove/ · Full documentation: [main README](../README.md)
+
 CaptionCove is a free subtitle-finding interface for movies, TV series, and anime. The app source is MIT-licensed and uses plain HTML, CSS, and JavaScript. No build, account, or API key is required. Discover, Movies, TV series, and Anime have shareable in-app links with category-specific search.
 
 ## Run locally
