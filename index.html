@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find and download subtitles for movies, TV series, and anime.">
+<title>Caption Cove · Subtitle finder</title>
+<link rel="stylesheet" href="style.css"><script src="vendor/fflate-0.8.2.js" defer></script><script src="app.js" defer></script>
+</head>
+<body data-world="all">
+<header class="topbar" id="top"><div class="shell nav">
+<a class="brand" href="#discover"><span class="logo">CC</span> Caption<span class="accent">Cove</span></a>
+<a class="help-link" href="#help">Download help</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="shell hero-layout">
+<div class="hero-content">
+<p class="hero-label" id="hero-label">SUBTITLE LIBRARY</p>
+<h1 id="hero-title">Find your<br><em>subtitles.</em></h1>
+<p class="intro" id="hero-description">Look up movies, TV series, and anime. Download subtitles in your language.</p>
+<form id="search" role="search"><label class="sr" for="query">Search titles</label><span class="glass" aria-hidden="true"></span><input id="query" type="search" required maxlength="120" placeholder="Search a title" enterkeyhint="search" autocomplete="off" aria-controls="results"><button id="clear-search" type="button" aria-label="Clear search" hidden>×</button><button class="search-submit" type="submit">Search</button></form>
+</div>
+<div class="poster-stage" id="poster-stage" role="group" aria-label="Featured titles"></div>
+</div>
+</section>
+<div class="shell worlds-wrap"><nav class="worlds" aria-label="Subtitle catalogs">
+<a class="world world-all" href="#discover" data-type="all"><span class="world-title">Discover</span><span class="world-detail">All titles</span></a>
+<a class="world world-movie" href="#movies" data-type="movie"><span class="world-title">Movies</span><span class="world-detail">Browse film subtitles</span></a>
+<a class="world world-series" href="#series" data-type="series"><span class="world-title">TV series</span><span class="world-detail">Browse by season</span></a>
+<a class="world world-anime" href="#anime" data-type="anime"><span class="world-title">Anime</span><span class="world-detail">Browse anime subtitles</span></a>
+</nav></div>
+<section class="shell catalog" aria-labelledby="result-heading">
+<div class="section-header"><div><h2 id="result-heading" tabindex="-1">Popular titles</h2></div><p id="status" role="status"></p></div>
+<div id="results" class="grid"></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="shell footer-grid">
+<div class="footer-brand"><a class="brand" href="#discover"><span class="logo">CC</span> Caption<span class="accent">Cove</span></a><p>Free, open-source subtitle finder.</p></div>
+<section class="footer-help" id="help" aria-labelledby="help-title"><h2 id="help-title">Use your subtitles</h2><p>Choose a language and download a subtitle file. Open your video player’s subtitle menu to load it. For a full season, select <strong>View season subtitles</strong> and download a ZIP.</p></section>
+<nav class="footer-links" aria-label="Browse catalogs"><h2>Browse</h2><a href="#movies">Movies</a><a href="#series">TV series</a><a href="#anime">Anime</a></nav>
+</div>
+<div class="shell footer-bottom"><a href="LICENSE.txt">MIT license</a><a href="#top">Back to top</a></div>
+</footer>
+<dialog id="details" aria-labelledby="title"><div class="dialog-top"><div><p class="kicker" id="kind"></p><h2 id="title"></h2></div><form method="dialog"><button class="close" aria-label="Close">×</button></form></div>
+<p id="description" hidden></p>
+<form id="lookup"><div id="episodes">
+<p id="episode-status" role="status"></p>
+<div id="episode-pickers" class="fields" hidden>
+<label>Season<select id="season-list"></select></label>
+<label>Episode<select id="episode-list"></select></label>
+</div>
+<div id="manual-pickers" class="fields" hidden>
+<label>Season<input id="season" type="number" min="0" max="999" value="1" required></label>
+<label>Episode<input id="episode" type="number" min="1" max="9999" value="1" required></label>
+</div>
+<div class="episode-actions"><button class="text-button" id="manual" type="button" hidden>Enter episode number</button><button class="text-button" id="whole-season" type="button" hidden>View season subtitles</button></div>
+</div><button class="primary" id="lookup-button">Find subtitles</button></form>
+<div class="subtitle-controls" hidden id="controls"><label for="language">Language</label><select id="language"></select></div><div id="season-export" class="season-export" hidden>
+<div><strong id="season-export-title">Season ZIP</strong><p>Choose a language to include one subtitle per available episode.</p></div>
+<button type="button" class="primary" id="download-season">Download season ZIP</button>
+<p id="zip-status" role="status"></p>
+</div><p role="status" id="subtitle-status"></p><div id="files"></div><a id="provider" target="_blank" rel="noopener noreferrer">Search this title on OpenSubtitles</a></dialog>
+</body></html>
