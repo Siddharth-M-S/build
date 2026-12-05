@@ -1,13 +1,6 @@
-# Siddharth-M-S / build
+# Build
 
-A collection of projects by Siddharth M.S. Browse the [live project directory](https://siddharth-m-s.github.io/build/).
+Projects by Siddharth M.S.
 
-## 🎬 [CaptionCove](captioncovo/) — Free Subtitle Downloader for Movies, TV Series & Anime
-
-Search for movie, TV series, and anime subtitles by title, preview SRT and WebVTT files, or download a season ZIP in a selected language. No account or API key required.
-
-- 🚀 **Live demo:** https://siddharth-m-s.github.io/build/captioncove/
-- 📖 **Full documentation:** [captioncovo/README.md](captioncovo/README.md)
-- 📄 **License:** [MIT](LICENSE)
-
-Contributions welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). If you find it useful, please ⭐ star the repo.
+- [CaptionCove](captioncovo/) — Find and download subtitles for movies, TV series, and anime. [Live app](https://siddharth-m-s.github.io/build/captioncove/)
+- [CommitQuest](https://github.com/Siddharth-M-S/commitquest) — Turn your GitHub commit history into an RPG character. [Live app](https://commitquest.netlify.app/)
